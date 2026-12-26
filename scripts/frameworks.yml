@@ -562,6 +562,13 @@ frameworks:
     repo: https://gitlab.com/violapeter/roble
     url: https://gitlab.com/violapeter/roble/-/blob/master/dist/roble.css
     min_only: true
+  sada:
+    author: peteti-avinash
+    author_name: Sada CSS
+    license: MIT
+    license_url: https://github.com/peteti-avinash/sada-css/blob/main/LICENSE.md
+    repo: https://github.com/peteti-avinash/sada-css
+    url: https://github.com/peteti-avinash/sada-css/blob/main/css/pico.classless.css
   sakura:
     author: oxalorg
     author_name: Mitesh Shah
